@@ -10,8 +10,8 @@
 10. Create folder `platforms/unix/plugins/PluginName` containing PluginName.c.
 11. Create folder `platforms/Cross/plugins/PluginName` containing PluginName.h file res.
 12. Run `apt install uuid-dev libcairo2-dev libpango1.0-dev`
-13. `cd build.linux64x64/squeak.cog.spur/build` and `./mvm`
-14. `gcc src/plugins/PluginName/PluginName.c platforms/unix/plugins/PluginName/PluginName.c -I"./platforms/Cross/vm/" -I"./platforms/Cross/plugins/PluginName/" -I"./platforms/unix/vm/" -I"./src/vm/" -I./build.linux64x64/squeak.cog.spur/build/ -o ./PluginName.so`
+13. `cd build.linux64x64/squeak.cog.spur/build` and `./mvm`. Once it errors or exits, continue.
+14. `gcc -m32 src/plugins/ABCFonts/ABCFonts.c platforms/unix/plugins/ABCFonts/ABCFontsPlugin.c -I"./platforms/Cross/vm/" -I"./platforms/Cross/plugins/ABCFonts/" -I"./platforms/unix/vm/" -I"./src/vm/" -I./build.linux64x64/squeak.cog.spur/build/ -DLSB_FIRST=1 -shared -fPIC -o ./ABCFonts.so`
 
 For updates: `Smalltalk unloadModule: 'PluginName'`
 
