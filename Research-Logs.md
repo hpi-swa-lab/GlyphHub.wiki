@@ -3,3 +3,7 @@
 [[10.10.2016   Fonts in Squeak]]
 
 [[12.10.16 Plug Ins in Squeak]]
+
+[[How to make a plugin]]
+
+[[17.10.16 plug in and Strings]]
