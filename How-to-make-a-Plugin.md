@@ -9,6 +9,11 @@
 9. Drag your Plugin Class and drop into "External Plugins".
 10. Create folder `platforms/unix/plugins/PluginName` containing PluginName.c.
 11. Create folder `platforms/Cross/plugins/PluginName` containing PluginName.h file res.
+12. Run `apt install uuid-dev libcairo2-dev libpango1.0-dev`
+13. `cd build.linux64x64/squeak.cog.spur/build` and `./mvm`
+14. `gcc src/plugins/PluginName/PluginName.c platforms/unix/plugins/PluginName/PluginName.c -I"./platforms/Cross/vm/" -I"./platforms/Cross/plugins/PluginName/" -I"./platforms/unix/vm/" -I"./src/vm/" -I./build.linux64x64/squeak.cog.spur/build/ -o ./PluginName.so`
+
+For updates: `Smalltalk unloadModule: 'PluginName'`
 
 
 * `src/`: generated C files
