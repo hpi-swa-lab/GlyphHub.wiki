@@ -7,8 +7,8 @@
 7. Build a Plugin class
 8. Refresh list in VMMaker
 9. Drag your Plugin Class and drop into "External Plugins".
-10. Create folder `platforms/unix/plugins/PluginName` containing PluginName.c.
-11. Create folder `platforms/Cross/plugins/PluginName` containing PluginName.h file res.
+10. Create folder `platforms/unix/plugins/PluginName` containing PluginName.c
+11. Create folder `platforms/Cross/plugins/PluginName` containing PluginName.h
 12. Run `apt install uuid-dev libcairo2-dev libpango1.0-dev libc6-dev-i386`
 13. `cd build.linux64x64/squeak.cog.spur/build` and `./mvm`. Once it errors or exits, continue.
 14. `gcc -m32 src/plugins/PluginName/PluginName.c platforms/unix/plugins/PluginName/PluginNamePlugin.c -I"./platforms/Cross/vm/" -I"./platforms/Cross/plugins/PluginName/" -I"./platforms/unix/vm/" -I"./src/vm/" -I./build.linux64x64/squeak.cog.spur/build/ -DLSB_FIRST=1 -shared -fPIC -o ../path-to-your-squeak-image/bin/PluginName`
