@@ -11,7 +11,7 @@
 11. Create folder `platforms/Cross/plugins/PluginName` containing PluginName.h file res.
 12. Run `apt install uuid-dev libcairo2-dev libpango1.0-dev libc6-dev-i386`
 13. `cd build.linux64x64/squeak.cog.spur/build` and `./mvm`. Once it errors or exits, continue.
-14. `gcc -m32 src/plugins/ABCFonts/ABCFonts.c platforms/unix/plugins/ABCFonts/ABCFontsPlugin.c -I"./platforms/Cross/vm/" -I"./platforms/Cross/plugins/ABCFonts/" -I"./platforms/unix/vm/" -I"./src/vm/" -I./build.linux64x64/squeak.cog.spur/build/ -DLSB_FIRST=1 -shared -fPIC -o ./ABCFonts.so`
+14. `gcc -m32 src/plugins/PluginName/PluginName.c platforms/unix/plugins/PluginName/PluginNamePlugin.c -I"./platforms/Cross/vm/" -I"./platforms/Cross/plugins/PluginName/" -I"./platforms/unix/vm/" -I"./src/vm/" -I./build.linux64x64/squeak.cog.spur/build/ -DLSB_FIRST=1 -shared -fPIC -o ../path-to-your-squeak-image/bin/PluginName`
 
 For updates: `Smalltalk unloadModule: 'PluginName'`
 
