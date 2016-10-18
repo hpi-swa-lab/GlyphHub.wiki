@@ -1,6 +1,6 @@
 1. Download a recent squeak image.
 2. Clone `git clone http://www.github.com/OpenSmalltalk/opensmalltalk-vm`.
-3. Copy contents of `image/BuildSqueakSpurTrunkVMMakerImage.st` into a Workspace and run.
+3. Copy the stuff at the bottom into a workspace and run it.
 4. Run `VMMakerTool openInWorld`.
 5. Select "Path to platform Code" as /home/tom/Code/squeak/opensmalltalk-vm/platforms
 6. Enter `unix` or `win32` as "Platform Name" as /home/tom/Code/squeak/opensmalltalk-vm/src
@@ -21,6 +21,7 @@ For updates: `Smalltalk unloadModule: 'PluginName'`
 * `platforms/Cross/plugins`: header of your plugin
 * `platforms/{win32,unix}/plugins`: sources of your plugin
 
+## Stuff at the bottom
 ```
 manifest := #(	('http://source.squeak.org/FFI'					1	('FFI-Pools' 'FFI-Kernel'))
 				('http://source.squeak.org/VMMaker'				6	('Balloon-Engine-Pools' 'BytecodeSets.spur' 'VMMaker.oscog' 'CogCompatibility' 'Cog' 'CogTools' 'ImageFormat'))
