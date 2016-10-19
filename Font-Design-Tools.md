@@ -15,6 +15,13 @@
 * unterstützt erst mal nur lateinische Buchstaben, auch nicht alle diaktrischen Zeichen
 * neue Schriftzeichen hinzufügen ist unmöglich/kompliziert
 
+
+## [Fontlab](http://www.fontlab.com)
+
+### General Information
+* Windows und Mac
+* keine kostenfreie Demo
+
 ## [FontForge](http://fontforge.github.io/en-US/)
 
 ### General Information
