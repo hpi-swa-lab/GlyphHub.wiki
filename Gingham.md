@@ -11,7 +11,7 @@ Variable Font
 ----------------
 - introduced in Version 1.8 of OpenType
 - a single font file that behaves like multiple fonts
-- this means a reduced in comparision
+- this means a reduced file size in comparision
 - --> webfonts can be loaded faster
 - --> possibly better designing / user fine-tuning
 - jointly developed by Microsoft, Google, Apple, and Adobe
