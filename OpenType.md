@@ -35,5 +35,7 @@ _“A TrueType font is a collection of several tables that contain different typ
 
 ## More information:
 [Wikipedia](https://en.wikipedia.org/wiki/OpenType)
+
 [OpenType Font File Specification] (https://www.microsoft.com/en-us/Typography/OpenTypeSpecification.aspx)
+
 (http://www.adobe.com/products/type/opentype.html)
