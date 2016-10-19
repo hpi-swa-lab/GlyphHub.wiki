@@ -14,3 +14,10 @@ Variable Font
 - this means a reduced in comparision
 - --> webfonts can be loaded faster
 - --> possibly better designing / user fine-tuning
+- jointly developed by Microsoft, Google, Apple, and Adobe
+- Tests & expected behaviour (earlier definitions sometimes left open to interpretation of software companies)
+- contains >= one axes that each provide particular variation between different extremes of a typeface design
+- only a single set of glyph outlines, and the other extremes or intermediate shapes are defined as deltas from those outlines
+- you can name special configurations (eg bold)
+- It is also possible to create an axis that affects only a single glyph
+- new Layout system (eg kerning, ligatures) (For instance, a variable font may employ different ligature substitutions at different ranges along a width axis, or disable graphically complex swash variant form substitutions for the heavier instances on a weight axis)
