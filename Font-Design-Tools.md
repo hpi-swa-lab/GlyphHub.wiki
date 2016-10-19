@@ -30,3 +30,18 @@
 ### Support
 * Lateinisches Alphabet und andere Alphabete (Griechisch, Thai, Japanisch etc.) unter encoding -> Reencode
 * man kann Schriften mit anderen Schriftzeichen damit öffnen und bearbeiten
+
+## [Glyphs](https://glyphsapp.com)
+
+### General Information
+* funktioniert nur auf Mac
+* 30 Tage Demo möglich
+* kann nicht weiter testen, weil ich keinen Mac habe
+
+### Usability
+* nicht testbar ohne Mac, gibt aber relativ viele Tutorials
+
+### Support (abgeleitet aus dem, was sie an Tutorials bieten)
+* lateinische Schriften
+* arabische Schriften
+* bietet Smart Components, die sich wohl besonders für CJK eignen
