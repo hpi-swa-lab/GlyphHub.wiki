@@ -32,3 +32,9 @@ Ideen
 
 - Kerning drucken?
 - Toolbuilder (geht vermutlich auch ohne sehr schnell)
+
+Vortagen
+------------
+- Prof Hirschfeld nicht da
+- Lasse evtl per Skype oä (evtl vorher mal testen)
+- Lasse kann auch bei anderen Zwischenergebnissen/Fragen kontaktiert werden, dann sehen ob er Zeit hat
