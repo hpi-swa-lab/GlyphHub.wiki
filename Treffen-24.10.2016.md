@@ -11,6 +11,7 @@ Tips
 - eigenen Code dokumentieren (zumindest restliche Teammitglieder sollten ihn verstehen)
 - ua beim priotisieren Demo vorstellen
 - Ideen aufschreiben (+ andere Erkenntnisse)
+- requirements aufschreiben / festhalten, Entscheidungen möglichst in Gruppe besprechen
 
 Designabwägungen
 ---------------------
