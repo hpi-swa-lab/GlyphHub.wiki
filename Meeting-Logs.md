@@ -17,3 +17,5 @@
 
 - erste Issues
 - VMMamker Tutorial
+
+[[Treffen 24.10.2016]]
