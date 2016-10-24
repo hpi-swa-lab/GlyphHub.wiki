@@ -23,6 +23,7 @@ Designabwägungen
 - evtl bei 2 Views im gezommenten Grundlinie anzeigen, evtl kein klassischer Cursor, evtl Kerning als Linie oä sichtbar machen
 - Gruppeneffekte? (wenn ja, evtl Farbhighlighting)
 - evtl immer nur einen der zwei Glyphen "schieben" (linker? rechter? Bauchgefühl?)
+- hell auf dunkel geht NICHT (bedenke zb drucken)
 
 Ideen
 -----------
