@@ -4,6 +4,7 @@ Tips
 - immer lauffähiges Image für Demo haben (zB Travis schreibt grüne Builds in HPI share Ordner)
 - möglichst viel dokumentieren (zB Fotos von Testdatensätzen Kerning, Skizzen von Ideen etc)
 - überlegen, wie der Arbeitsablauf im Tool sein soll
+- erst schnell grobes, minimales funktionsfähig, danach fancy
 
 Designabwägungen
 ---------------------
