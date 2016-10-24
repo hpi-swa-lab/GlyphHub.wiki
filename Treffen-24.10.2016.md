@@ -21,6 +21,8 @@ Designabwägungen
 - 2 View, einmal gewünschte Textgröße und einmal gezommt (im gezommt wird vom Nutzer verändert, Änderungen sieht man bei beidem)
 - Maus vs Tasten (Maus schwerer umzusetzen, Tasten können feste Stufen intuitiver beachten)
 - evtl bei 2 Views im gezommenten Grundlinie anzeigen, evtl kein klassischer Cursor, evtl Kerning als Linie oä sichtbar machen
+- Gruppeneffekte? (wenn ja, evtl Farbhighlighting)
+- evtl immer nur einen der zwei Glyphen "schieben" (linker? rechter? Bauchgefühl?)
 
 Ideen
 -----------
