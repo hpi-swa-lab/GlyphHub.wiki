@@ -33,7 +33,7 @@ Ideen
 - Kerning drucken?
 - Toolbuilder (geht vermutlich auch ohne sehr schnell)
 
-Vortagen
+Vortragen
 ------------
 - Prof Hirschfeld nicht da
 - Lasse evtl per Skype oä (evtl vorher mal testen)
