@@ -12,6 +12,8 @@ Tips
 - ua beim priotisieren Demo vorstellen
 - Ideen aufschreiben (+ andere Erkenntnisse)
 - requirements aufschreiben / festhalten, Entscheidungen möglichst in Gruppe besprechen
+- dY
+- code von Kommilitonen lesen / verstehen (kann iwann zu umständlich werden, aber die Grundprinzipien / High Level sollte jeder verstehen)
 
 Designabwägungen
 ---------------------
