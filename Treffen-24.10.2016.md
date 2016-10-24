@@ -5,6 +5,12 @@ Tips
 - möglichst viel dokumentieren (zB Fotos von Testdatensätzen Kerning, Skizzen von Ideen etc)
 - überlegen, wie der Arbeitsablauf im Tool sein soll
 - erst schnell grobes, minimales funktionsfähig, danach fancy
+- immer sicher gehen, dass alles kritische läuft (hier auch einfach-bis-fancy beachten)
+- jeder sollte Ziel kennen, Abstimmung unter einander
+- refactoring, priotisieren (alle Baustellen müssen laufen)
+- eigenen Code dokumentieren (zumindest restliche Teammitglieder sollten ihn verstehen)
+- ua beim priotisieren Demo vorstellen
+- Ideen aufschreiben (+ andere Erkenntnisse)
 
 Designabwägungen
 ---------------------
@@ -13,6 +19,7 @@ Designabwägungen
 - 1 View wie bei Photoshop oä (evtl viel hin-und-her gezoome)
 - 2 View, einmal gewünschte Textgröße und einmal gezommt (im gezommt wird vom Nutzer verändert, Änderungen sieht man bei beidem)
 - Maus vs Tasten (Maus schwerer umzusetzen, Tasten können feste Stufen intuitiver beachten)
+- evtl bei 2 Views im gezommenten Grundlinie anzeigen, evtl kein klassischer Cursor, evtl Kerning als Linie oä sichtbar machen
 
 Ideen
 -----------
