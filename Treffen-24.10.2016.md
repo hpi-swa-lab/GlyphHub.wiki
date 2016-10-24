@@ -10,7 +10,7 @@ Designabwägungen
 ---------------------
 
 - 1 View vs 2 Views
-- 1 View wir bei Photoshop oä
+- 1 View wie bei Photoshop oä (evtl viel hin-und-her gezoome)
 - 2 View, einmal gewünschte Textgröße und einmal gezommt (im gezommt wird vom Nutzer verändert, Änderungen sieht man bei beidem)
 - Maus vs Tasten (Maus schwerer umzusetzen, Tasten können feste Stufen intuitiver beachten)
 
