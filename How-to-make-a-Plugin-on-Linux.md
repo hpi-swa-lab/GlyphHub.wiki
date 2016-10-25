@@ -2,17 +2,18 @@
 2. Clone `git clone http://www.github.com/OpenSmalltalk/opensmalltalk-vm`.
 3. Copy the stuff at the bottom into a workspace and run it.
 4. Run `VMMakerTool openInWorld`.
-5. Select "Path to platform Code" as /home/tom/Code/squeak/opensmalltalk-vm/platforms
-6. Enter `unix` or `win32` as "Platform Name" as /home/tom/Code/squeak/opensmalltalk-vm/src
-7. Build a Plugin class
-8. Refresh list in VMMaker
-9. Drag your Plugin Class and drop into "External Plugins".
-10. Create folder `platforms/unix/plugins/PluginName` containing PluginName.c
-11. Create folder `platforms/Cross/plugins/PluginName` containing PluginName.h
-12. Run `apt install uuid-dev libcairo2-dev libpango1.0-dev libc6-dev-i386`
-13. `cd build.linux64x64/squeak.cog.spur/build` and `./mvm`. Once it errors or exits, continue.
-14. Press Generate External Plugins
-15. `gcc -m32 src/plugins/PluginName/PluginName.c platforms/unix/plugins/PluginName/PluginNamePlugin.c -I"./platforms/Cross/vm/" -I"./platforms/Cross/plugins/PluginName/" -I"./platforms/unix/vm/" -I"./src/vm/" -I./build.linux64x64/squeak.cog.spur/build/ -DLSB_FIRST=1 -shared -fPIC -o ../path-to-your-squeak-image/bin/PluginName`
+5. Select path-to-the-repo/opensmalltalk-vm/platforms as "Path to platform Code"
+6. Enter `unix` as "Platform Name"
+7. Select path-to-the-repo/opensmalltalk-vm/src as "Path to generated ..."
+8. Build a Plugin class
+9. Refresh list in VMMaker
+10. Drag your Plugin Class and drop into "External Plugins".
+11. Create folder `platforms/unix/plugins/PluginName` containing PluginName.c
+12. Create folder `platforms/Cross/plugins/PluginName` containing PluginName.h
+13. Run `apt install uuid-dev libcairo2-dev libpango1.0-dev libc6-dev-i386`
+14. `cd build.linux64x64/squeak.cog.spur/build` and `./mvm`. Once it errors or exits, continue.
+15. Press Generate External Plugins
+16. `gcc -m32 src/plugins/PluginName/PluginName.c platforms/unix/plugins/PluginName/PluginNamePlugin.c -I"./platforms/Cross/vm/" -I"./platforms/Cross/plugins/PluginName/" -I"./platforms/unix/vm/" -I"./src/vm/" -I./build.linux64x64/squeak.cog.spur/build/ -DLSB_FIRST=1 -shared -fPIC -o ../path-to-your-squeak-image/bin/PluginName`
 
 For updates: `Smalltalk unloadModule: 'PluginName'`
 
