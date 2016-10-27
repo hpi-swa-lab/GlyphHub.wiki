@@ -18,4 +18,15 @@
 - erste Issues
 - VMMamker Tutorial
 
+27.10.16
+----------------
+Ideen/Anregungen:
+- undo button
+- schon angefasste paare funktion
+- für vollständige feedback schleife fehlt ufo nach opentype (+ in anderen Editor öffnen)
+- weiterführend:
+          - gute kurvenzeichentools
+          - bilder digitalisieren
+          - als gruppe an font arbeiten
+
 [[Treffen 24.10.2016]]
