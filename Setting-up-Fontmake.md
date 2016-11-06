@@ -4,7 +4,7 @@ In your squeak's `shared` folder:
 (checkout https://github.com/googlei18n/fontmake for details)
 
 ```
-git@github.com:googlei18n/fontmake.git
+git clone git@github.com:googlei18n/fontmake.git
 pip install -r requirements.txt
 pip install -e .
 ```
