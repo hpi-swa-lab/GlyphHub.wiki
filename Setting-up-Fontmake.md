@@ -5,6 +5,7 @@ In your squeak's `shared` folder:
 
 ```
 git clone git@github.com:googlei18n/fontmake.git
+cd fontmake
 pip install -r requirements.txt
 pip install -e .
 ```
