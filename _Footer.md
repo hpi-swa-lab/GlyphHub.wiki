@@ -1,1 +1,1 @@
-Jacet Font Design Bachelor Projekt ファン
+Jacet Font Design Bachelor Projekt - Fun ファン
