@@ -17,7 +17,7 @@ Glyphen erstellen (für eine erste Glyphenmenge, zB das lateinische Alphabet)
   - Kerning
   - Ligaturen
 
-vorige zwei Schritt solange widerholen, bis Glyphen für alle gewünschten Sprachen oä vorhanden sind
+vorige zwei Schritt solange wiederholen, bis Glyphen für alle gewünschten Sprachen oä vorhanden sind
 ------------------------------------
 - diesen Schritt kann man evtl auf mehrere Personen aufteilen, wenn das Grunddesign bereits feststeht
 
