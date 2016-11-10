@@ -12,10 +12,10 @@ Skizzen (optional)
 Glyphen erstellen (für eine erste Glyphenmenge, zB das lateinische Alphabet)
 --------------------
 - in beliebiger Reihenfolge folgende Dinge für alle Glyphen tun:
-         - Outlines erstellen
-         - Spacing
-         - Kerning
-         - Ligaturen
+  - Outlines erstellen
+  - Spacing
+  - Kerning
+  - Ligaturen
 
 vorige zwei Schritt solange widerholen, bis Glyphen für alle gewünschten Sprachen oä vorhanden sind
 ------------------------------------
