@@ -7,4 +7,4 @@ A-Z und a-z sind einzeln definiert
 Tiefere Abhängigkeitsbäume gibt es praktisch nicht, Ausnahme scheinen einzelne Anführungszeichen zu sein, hierbei besteht das rechte aus einer gespiegelten Version des linken, das wiederum eine verschobene Version des Kommas ist.
 
 ## Fira Sans
-TODO
+Hier ist es wesentlich schwerer zu sagen was von was abhängt, da es deutlich mehr Glyphen gibt, aber generell scheint es ähnlich wie bei Open-Baskerville zu sein. Komponenten scheinen nur bei Ausnahmen wie Anführungszeichen, aus anderen Komponenten zu bestehen.
