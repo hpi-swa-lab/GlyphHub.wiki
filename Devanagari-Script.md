@@ -22,7 +22,7 @@ Devanagari:
 *  has ligatures, however many more than in latin (depending on the language that is used up to several thousand)
 * has lots of diatrical marks, similar to those in latin alphabets, they can be added to letters
 
-there also have been some attempts to have similar lines as ascender and cap height etc. in devangari, but there is no generally accepted solution, see this article: http://www.idc.iitb.ac.in/resources/dt-jan-2009/Anatomy%20of%20Devanagari.pdf 
+there also have been some attempts to have similar lines as ascender and cap height etc. in devangari, but there is no generally accepted solution, see [this article](http://www.idc.iitb.ac.in/resources/dt-jan-2009/Anatomy%20of%20Devanagari.pdf)
 
 
 Some additional features also need to be considered:
