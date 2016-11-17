@@ -30,3 +30,8 @@ Some additional features also need to be considered:
 
 
 Exapmle of [an UFO Devanagari font](https://github.com/erinmclaughlin/SSPDevanagari), it is however not very well developed.
+
+More Resources:
+http://www.typoday.in/2013/spk_papers13/sarang-kulkarni-typographyday2013.pdf
+http://designwithfontforge.com/en-US/Designing_Devanagari_Typefaces.html
+http://lh6.ggpht.com/_BkOsthGKM3U/TPibeyKaEoI/AAAAAAAABOo/zkDrdUhWjYE/anatomy_of_hindi_font-01.jpg
