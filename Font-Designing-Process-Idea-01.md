@@ -1,3 +1,5 @@
+![Font Design Process Idea](http://i.imgur.com/sP3gmgB.png)
+
 an idea for a Font
 ----------------------
 - Anwendungszweck
