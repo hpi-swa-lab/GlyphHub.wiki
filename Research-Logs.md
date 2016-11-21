@@ -4,8 +4,6 @@
 
 [[12.10.16 Plug Ins in Squeak]]
 
-[[How to make a plugin on Linux]]
-
 [[17.10.16 plug in and Strings]]
 
 [[Gingham]]
@@ -15,3 +13,11 @@
 [[Font Design Tools]]
 
 [[ Font Abhängigkeitsbaum ]]
+
+[[...but I can't write my name.]]
+
+[[Devanagari Script]]
+
+[[Font Tool Examples]]
+
+[[Overview of UFO3]]
