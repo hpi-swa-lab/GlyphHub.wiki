@@ -1,15 +1,15 @@
 WORK IN PROGRESS
 
-Devanagari is an alphabet used to write i.e. Hindi or Sanskrit
+Devanagari is an alphabet used to write i.e. Hindi or Sanskrit.
 
-* letter based alphabet
-* read from left to right
-
-Letters can sometimes be written in a different order, than they are read in (i.e. i always comes before the consonant but is pronounced afterwards)
-Every consonant inherits the vowel a
-two types of vowels  - detached vowels and vowel marks
-Vowel marks can appear before, after, below and above the consonent
-detached vowels are used at the beginning of a word or after another vowel
+## About Devanagari
+* It's a letter based alphabet
+* It is read from left to right
+* Letters can sometimes be written in a different order, than they are read in (i.e. i always comes before the consonant but is pronounced afterwards)
+* Every consonant inherits the vowel a
+* There are two types of vowels  - detached vowels and vowel marks
+    * Vowel marks can appear before, after, below and above the consonent
+    * Detached vowels are used at the beginning of a word or after another vowel
 
 there are also other pronunciation helpers (similar to the ones on japanese kana)
 
