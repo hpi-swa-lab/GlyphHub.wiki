@@ -36,3 +36,7 @@ Functional requirements will be discussed continuously with our project partner 
    * Render glyphs in a textual context to improve kerning and other properties
    * Design families of fonts to be used side-by-side, even a mixture of different writing systems
  * Support well-known data exchange formats such as UFO and OpenType, even with incomplete font data
+
+
+
+See original pdf [here](https://hpi.de/fileadmin/user_upload/hpi/dokumente/studiendokumente/bachelor/bachelorprojekte/2016_17/RH1_Hirschfeld_BA_Projekt_2016_17.pdf)
