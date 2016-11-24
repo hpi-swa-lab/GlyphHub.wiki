@@ -30,3 +30,9 @@ Ideen/Anregungen:
           - als gruppe an font arbeiten
 
 [[Treffen 24.10.2016]]
+
+07.11.16
+---------------
+- dokumentiert das whiteboard
+- am Ende des Tages: Rollos runter, zweimal abschließen
+
