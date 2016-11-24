@@ -1,3 +1,5 @@
+[[Work Documentation]]
+
 [[Research Logs]]
 
 [[Meeting Logs]]
