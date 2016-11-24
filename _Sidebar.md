@@ -5,3 +5,5 @@
 [[Meeting Logs]]
 
 [[Tutorials]]
+
+[[Resources]]
