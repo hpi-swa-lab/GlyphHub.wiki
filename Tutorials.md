@@ -2,6 +2,4 @@
 
 [[Setting up Fontmake]]
 
-[[Useful Repositories]]
-
 [[Cross Compiling for Squeak]]
