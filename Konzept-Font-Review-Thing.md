@@ -9,7 +9,7 @@ more specifically: mapping between
 
 # Main Process
 
-**insert diagram here**
+![Diagram visualing process](http://tombeckmann.de/bp/font-review-process.png)
 
 # Additional Features
 - Profile (including info such as mother tongue, languages of expertise)
