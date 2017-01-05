@@ -24,3 +24,10 @@
 	- are there differences in the process for different scripts?
 
 - what do you think of our process idea?
+
+
+
+
+new:
+- do you write down which languages you want to support with a font anywhere and would you like some kind of feedback how close you are to being done?
+- do reviewers (especially font experts) only look at large test-documents with example texts (or similar) or also at single glyphs/ligatures etc.?
