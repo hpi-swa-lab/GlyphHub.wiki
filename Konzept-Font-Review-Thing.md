@@ -2,7 +2,7 @@
 furduck == unicode codepoints + (opentype) features
 
 more specifically: mapping between
-    unicode codepoints + (opentype) features
+    unicode codepoints + (opentype) features + font
         =>
     set of curves or picture + list of comments
 ```
