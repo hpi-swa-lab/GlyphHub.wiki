@@ -18,3 +18,6 @@
   * **Ja:** Wie (mit welchem Tool)? Wobei hilft das? Wie groß ist der "Altersunterschied" zwischen den verglichenen Versionen? Ist es immer ein Vergleich über die ganze Font/einen Satz/einen Glyph?
   * **Nein:** Würde es helfen jederzeit mit einem Button durch alle Versionen eines glyphen/eines Satzes/der Font durchzuscrollen?
 * Angenommen ein Reviewer könnte direkt Kurven eines Glyphs ändern. Meinen Sie, dass hätte eine Qualität, die Sie direkt in Ihr Projekt übernehmen würden? **Nein:** Wäre es dennoch hilfreich die Unterschiede zwischen Ihrem Glyph und dem veränderten zu sehen, z.B. überlagert?
+
+## Font Wiki
+* Stellen Sie sich eine Sammlung von Wissen über Glyphen bzw. Kombinationen von Glyphen vor. Dort könnte Inspiration (gute/schlechte Beispiele), Kriterien zur Korrektheit des Glyphen und Trivia über den Glyph selbst gesammelt werden.
