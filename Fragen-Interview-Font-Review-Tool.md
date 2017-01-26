@@ -1,3 +1,5 @@
+# Fragen für Designer
+
 ## Momentaner Zustand der Review
 * Beziehen Sie Feedback zu Ihren Font-Projekten? Von wem (Experten/Kunden)?
 * Über welche Art und Weise findet das Feedback statt (Test-PDFs/Mail/Github)? Gedruckt/nicht gedruckt?
@@ -33,5 +35,15 @@
 * do you remember when you started designing fonts? (low prio)
 * progress? (worst case fallback for the worst case of all worst cases)
 
+# Fragen für Reviewer
 
-## Final questions
+## Momentaner Zustand der Review
+* Wem geben Sie Feedback? Einzelnen Designern/Gruppen?
+* Über welche Art und Weise findet das Feedback statt (Test-PDFs/Mail/Github)? Gedruckt/nicht gedruckt?
+* Zu welchen Aspekten der Font geben Sie Feedback (Glyph-Formen/tatsächliche Fehler/Ästhetik/Kerning/OT-Features)?
+* Entstehen daraus zum Teil Gespräche oder wird das Feedback i.d.R. einfach direkt umgesetzt?
+* Wann geben Sie Feedback (bereits zu den ersten Skizzen/Sätzen, täglich/wöchentlich)?
+* In welcher Form findet das Feedback statt (Annotationen in den Glyphen/Glyph-Diffs/Textuell/Zeichnungen)?
+* Gibt es Fehler, die praktisch bei jedem Projekt wieder auftreten? Gibt es Feedback, dass sozusagen "verallgemeinbar" ist?
+* Welche Tools benutzen Sie für Ihre Reviews? (InDesign/diffing/...)
+* Wie prüfen Sie, ob das Feedback korrekt umgesetzt wurde? (PDF zurück mit den Änderungen/alles nochmal neu durchgehen)
