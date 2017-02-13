@@ -7,8 +7,13 @@
 * Unzip, add filetree repository to `animations/repository` folder, load Animations package
 * Create new "AnimMorphicProject" in Squeak (via `Squeak Main Menu > Projects > New > AnimMorphicProject`)
 * Load `Bootstrap` package from our repo
-* Open VMMaker (`VMMakerTool openInWorld`) and build the PangoPlugin plugin
-* Verify that your file structure fits with the recommended one or open the Makefile in the next step and adapt the two paths at the top
+* Verify that your file structure fits with the recommended one or open the Makefile from the last step and adapt the two paths at the top (ideally by overriding via envorinment vars)
+* Open VMMaker (`VMMakerTool openInWorld`) and build the PangoPlugin plugin, sample paths:
+  - `Path to platforms`: `/home/tom/squeak/opensmalltalk-vm/platforms`
+  - `Platform name`: `unix`
+  - `Path to generated`: `/home/tom/squeak/opensmalltalk-vm/src`
+  - Drag and drop Bootstrap from the leftmost to the rightmost column
+  - Press `External Plugins` at the top
 * Go into `$REPO/PangoPlugin/unix` and run `make symlink && make`
 
 ### Recommended file structure setup:
