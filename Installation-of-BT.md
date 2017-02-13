@@ -7,6 +7,7 @@
 * Unzip, add filetree repository to `animations/repository` folder, load Animations package
 * Create new "AnimMorphicProject" in Squeak (via `Squeak Main Menu > Projects > New > AnimMorphicProject`)
 * Load `Bootstrap` package from our repo
+* Install the pango plugin via one of the two ways below
 
 ##### Setup for Building
 
