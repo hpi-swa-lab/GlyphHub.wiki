@@ -3,4 +3,5 @@
 * Unzip, add filetree repository to `animations/repository` folder, load Animations package
 * Create new "AnimMorphicProject" in Squeak
 * Load `Bootstrap` package from our repo
-* 
+* Open VMMaker (`VMMakerTool openInWorld`) and build the PangoPlugin plugin
+* Go into `$REPO/PangoPlugin/unix` and run `make`
