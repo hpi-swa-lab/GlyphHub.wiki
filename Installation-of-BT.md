@@ -24,6 +24,8 @@
 ##### Setup for lazy people
 * Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 
+### Trying it out
+Check out the AAAAAAA class.
 
 ### Recommended file structure setup:
 ```
