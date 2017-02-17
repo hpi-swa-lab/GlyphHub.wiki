@@ -1,7 +1,7 @@
 ### Installation Procedure
 
 * Make sure you got `sudo apt install libpangocairo-1.0-0:i386` installed.
-* Clone the stuff
+* Clone the stuff. Make sure to also pull submodules, otherwise you don't get to have icons.
 * Download [Animations zip](https://github.com/hpi-swa/animations)
 * Unzip, add filetree repository to `animations/repository` folder, load Animations package
 * Create new "AnimMorphicProject" in Squeak (via `Squeak Main Menu > Projects > New > AnimMorphicProject`)
