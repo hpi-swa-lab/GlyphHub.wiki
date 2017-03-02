@@ -1,0 +1,13 @@
+# Label
+
+### Styling
+
+A number of default styles exist on the label's class side. Run `BTExamples text openInWorld` to see a demo of all available defaults. If you need to do more complex styling, you can use the `styleAttributes:` dictionary, e.g.
+```
+BTLabel new styleAttributes: ({
+  'size' -> 'smaller'.
+  'weight' -> '700' } as: Dictionary)
+```
+If you need to only have a portion of the text to be stylized, you may use tags directly, e.g. `'This is <span style="italic">italic</span> text'`.
+
+All available attributes can be seen here: [https://developer.gnome.org/pango/stable/PangoMarkupFormat.html](https://developer.gnome.org/pango/stable/PangoMarkupFormat.html)
