@@ -16,9 +16,9 @@ To be able to use the most cascades, always start declaring the inner most widge
 ```
 
 ## 3. Avoid overriding color schemes
-Color schemes in their current state support so called "color modes", which allows e.g. badges to use an inverted color scheme (light text on dark background) while still inheriting the scheme from its parent. These modes, however, are only defined for the default colorschemes (#danger, #success, #warning, #secondary, #info) and creating with your own colors will disable modes.
+> **Technical background:** Color schemes in their current state support so called "color modes", which allows e.g. badges to use an inverted color scheme (light text on dark background) while still inheriting the scheme from its parent. These modes, however, are only defined for the default colorschemes (#danger, #success, #warning, #secondary, #info) and creating with your own colors will disable modes.
 
-In general, this is not a problem if you build a "leaf" widget, in particular if it has a background of its own. Never assign a custom color scheme in a container widget though, as it will break color modes for all its children as well, due to the inheritance mechanism.
+In general, assigning a new color scheme is not a problem if you build a "leaf" widget (aka one that does not have children, like a label), in particular if it has a background of its own. Never assign a custom color scheme in a container widget though, as it will break color modes for all its children as well, due to the inheritance mechanism.
 
 ## 4. Use semantic containers
 Essentially any widget can act as a container if you call `withLayout` on it, however, for semantic purposes, try using `BTPage new`, which is essentially a bare widget with a layout, whenever you need a column of widgets. There is also a class side constructor `BTPage row` for horizontal containers. Both of these assign spacing by default, but you can unset it via `page spacing: 0`.
