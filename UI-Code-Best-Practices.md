@@ -26,3 +26,6 @@ Any widget can act as a container if you call `withLayout` on it, however, for s
 For toplevels, use the BTTopLevel class (which contains a vertical layout by default), and for dialogs the BTDialog class.
 
 Don't subclass from `BTPage` though, always subclass from `BTWidget` and call `withLayout` if needed. `BTPage` is only for building the widget hierarchy. (Exception here is of course, if you want to build a specialized page container)
+
+## 5. Use predefined values wherever possible
+Try to use a multiple of `BTWidget class>>spacing` or `BTWidget class>>borderRadius`. If you realize that the value is to small or too high, try using e.g. `BTWidget spacing / 2` or `BTWidget spacing * 3` first.
