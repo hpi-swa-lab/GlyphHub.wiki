@@ -21,6 +21,8 @@ To be able to use the most cascades, always start declaring the inner most widge
 In general, assigning a new color scheme is not a problem if you build a "leaf" widget (aka one that does not have children, like a label), in particular if it has a background of its own. Never assign a custom color scheme in a container widget though, as it will break color modes for all its children as well, due to the inheritance mechanism.
 
 ## 4. Use semantic containers
-Essentially any widget can act as a container if you call `withLayout` on it, however, for semantic purposes, try using `BTPage new`, which is essentially a bare widget with a layout, whenever you need a column of widgets. There is also a class side constructor `BTPage row` for horizontal containers. Both of these assign spacing by default, but you can unset it via `page spacing: 0`.
+Any widget can act as a container if you call `withLayout` on it, however, for semantic purposes, try using `BTPage new`, which is essentially a bare widget with a layout, whenever you need a column of widgets. There is also a class side constructor `BTPage row` for horizontal containers. Both of these assign spacing by default, but you can unset it via `page spacing: 0`.
 
 For toplevels, use the BTTopLevel class (which contains a vertical layout by default), and for dialogs the BTDialog class.
+
+Don't subclass from `BTPage` though, always subclass from `BTWidget` and call `withLayout` if needed. `BTPage` is only for building the widget hierarchy. (Exception here is of course, if you want to build a specialized page container)
