@@ -1,7 +1,8 @@
 # Events
 
-To use events as per the observer pattern, use `triggerEvent:`/`triggerEvent:with:`/`triggerEvent:withArguments:`. Don't emit these directly, but always place them in a dedicated `triggerMyEvent:arg2:` method. All of these methods, and only those, should be found in a `events` category of your class. Example for a `clicked` event.
+To use events as per the observer pattern, use `triggerEvent:`/ `triggerEvent:with:`/ `triggerEvent:withArguments:`. Don't emit these directly, but always place them in a dedicated `triggerMyEvent:arg2:` method. All of these methods, and only those, should be found in an `events` category of your class.
 
+Example for a `clicked` event:
 ```
 MyClass>>triggerClicked: anEvent
   self triggerEvent: #clicked with: anEvent
