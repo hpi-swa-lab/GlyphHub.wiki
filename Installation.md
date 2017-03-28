@@ -1,3 +1,9 @@
+## Server Component
+
+Make sure you got `pip3 python3` installed. Switch to the `server/` sub-directory and run `pip3 install -m requirements.txt`, then run `python3 run.py`.
+
+## Bootstrap Framework
+
 ### Installation Procedure
 
 * Make sure you got `sudo apt install libpangocairo-1.0-0:i386` installed.
