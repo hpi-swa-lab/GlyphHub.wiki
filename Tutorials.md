@@ -4,4 +4,4 @@
 
 [[Cross Compiling for Squeak]]
 
-[[Installation of BT]]
+[[Set Up Server Locally]]
