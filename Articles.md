@@ -8,6 +8,8 @@
 
 [[ Gingham|[article] Gingham]]
 
+[[ Kerning Test Texte|[article] Kerning Test Texte]]
+
 [[ Open Type feature list|[article] Open Type feature list]]
 
 [[ OpenType|[article] OpenType]]
