@@ -11,7 +11,7 @@ Sort your page into the categories in the sidebar. If you can't find a good fitt
 ## Maintaining pages
 If you find a typo or grammar mistake on a page, please fix it immediately. It takes less than a minute and will keep everything on here nice and tidy.  
 
-If you find something on a page that is wrong, either because whatever is being talked about has changed or the original author didn't know better, and you don't have time to fix it immediately, please make an issue for it [[here|https://github.com/HPI-SWA-Lab/BP2016H1/issues) and tag it as a wiki-issue.
+If you find something on a page that is wrong, either because whatever is being talked about has changed or the original author didn't know better, and you don't have time to fix it immediately, please make an issue for it [[here|https://github.com/HPI-SWA-Lab/BP2016H1/issues]] and tag it as a wiki-issue.
 
 
 
