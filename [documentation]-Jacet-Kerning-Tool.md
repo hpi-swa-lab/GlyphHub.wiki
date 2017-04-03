@@ -9,4 +9,4 @@ The target view shows a preview of the current kerning in a text of your choice.
 Once you are happy with your kerning, you can save it to the font's kerning.plist. The tool also allows you to generate an otf file using the new kerning. To do so we use [fontmake](https://github.com/googlei18n/fontmake) as a plug in.
 
 [Short demo video](https://youtu.be/o0J9YXD1qPo)  
-TODO: Download Link
+[Demo Image](https://www.dropbox.com/sh/4zekf0n0azc4dfo/AAAMKiofd4Jp_fOvwgnJr2zfa/DEMO_StandVortrag2_AllInOneImage.zip?dl=0)
