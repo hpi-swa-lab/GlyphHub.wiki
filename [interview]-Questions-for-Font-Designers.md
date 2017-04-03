@@ -1,4 +1,4 @@
-**Also take a look at [[Fragen Interview Font Review Tool]]**
+**Also take a look at [[Fragen Interview Font Review Tool|[interview] Fragen Interview Font Review Tool]]**
 
 - what is your current process while designing a font?
 	- do you often make drafts with pen and paper or digitally?
