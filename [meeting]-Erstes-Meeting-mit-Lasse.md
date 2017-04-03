@@ -1,3 +1,4 @@
+10.10.2016
 ## Notizen zum Fontdesign
 * interpolieren zw. zwei schriftarten (z.b. fett und dünn) wird viel genutzt
 * adhesion: Ableiten von mehren Glyphen aus einem Grundglyph
