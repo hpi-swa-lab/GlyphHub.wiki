@@ -1,4 +1,5 @@
 # Welcome to the BP2016H1 wiki!
+# CURRENTLY UNDER CONSTRUCTION
 
 We are five bachelor students of the Software Architecture Group at the Hasso Plattner Institute in Potsdam.
 
