@@ -1,23 +1,18 @@
-[[10.10.2016   first thoughts]]
+[[...but I can't write my name.|[article] ...but I can't write my name.]]
 
-[[10.10.2016   Fonts in Squeak]]
+[[ Fonts in Squeak|[article] Fonts in Squeak]]
 
-[[12.10.16 Plug Ins in Squeak]]
+[[ Devanagari Script|[article] Devanagari Script]]
 
-[[17.10.16 plug in and Strings]]
+[[ Font Design Tools|[article] Font Design Tools]]
 
-[[Gingham]]
+[[ Gingham|[article] Gingham]]
 
-[[OpenType]]
+[[ Open Type feature list|[article] Open Type feature list]]
 
-[[Font Design Tools]]
+[[ OpenType|[article] OpenType]]
 
-[[ Font Abhängigkeitsbaum ]]
+[[ Overview of UFO3|[article] Overview of UFO3]]
 
-[[...but I can't write my name.]]
+[[ Plug Ins in Squeak|[article] Plug Ins in Squeak]]
 
-[[Devanagari Script]]
-
-[[Font Tool Examples]]
-
-[[Overview of UFO3]]
