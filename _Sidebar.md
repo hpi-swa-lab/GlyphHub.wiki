@@ -8,6 +8,4 @@
 
 [[Meetings]]
 
-[[Resources]]
-
 [[Work Documentation]]
