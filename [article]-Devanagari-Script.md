@@ -1,5 +1,3 @@
-WORK IN PROGRESS
-
 Devanagari is an alphabet used to write i.e. Hindi or Sanskrit.
 
 ## About Devanagari
@@ -28,7 +26,7 @@ Most importantly the top line, all letters of one word align through this line (
 
 
 **More Resources:**  
-[Exapmle of an UFO Devanagari font](https://github.com/erinmclaughlin/SSPDevanagari)  
+[Example of an UFO Devanagari font](https://github.com/erinmclaughlin/SSPDevanagari)  
 [Common Problems with Devanagari Fonts](http://www.typoday.in/2013/spk_papers13/sarang-kulkarni-typographyday2013.pdf)  
 [A Guide to designing Devanagari Fonts](http://designwithfontforge.com/en-US/Designing_Devanagari_Typefaces.html)  
 [Anatomy of Devanagari](http://lh6.ggpht.com/_BkOsthGKM3U/TPibeyKaEoI/AAAAAAAABOo/zkDrdUhWjYE/anatomy_of_hindi_font-01.jpg)
