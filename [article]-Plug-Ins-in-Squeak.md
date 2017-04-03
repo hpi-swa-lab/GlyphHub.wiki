@@ -31,3 +31,23 @@ Stand 2006
 [VMMaker Download](http://source.squeak.org/VMMaker/)
 
 - Download
+
+
+
+
+Fehlerquellen bei plugin Erstellung
+-------------------------------------
+- wenn Fehler bei .obj, Rebuild (= altes obj löschen)
+- c Index beginnt bei 0
+
+Squeak Objects
+-----------------
+- different kinds
+- variable size, constant size
+
+String plugin-c
+----------------
+- example at sslplugin
+- String variabel lang, definiert über Start und Länge
+- genau genommen nicht "String", sondern Anzahl von bytes (UTF-8 is the way to go)
+- ByteStrings, WideStrings
