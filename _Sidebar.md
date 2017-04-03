@@ -1,11 +1,11 @@
-[[Work Documentation]]
+**[[Rules]]**
 
-[[Research Logs]]
+[[Articles]]
 
-[[Meeting Logs]]
+[[Guides]]
 
-[[Tutorials]]
+[[Meetings]]
 
 [[Resources]]
 
-[[Organization]]
+[[Work Documentation]]
