@@ -29,7 +29,7 @@ Ideen/Anregungen:
           - bilder digitalisieren
           - als gruppe an font arbeiten
 
-[[Treffen 24.10.2016]]
+[[Treffen 24.10.2016 |[meeting] Treffen 24.10.2016]]
 
 07.11.16
 ---------------
