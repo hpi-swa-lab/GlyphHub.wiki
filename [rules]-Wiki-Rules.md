@@ -5,6 +5,6 @@
 * Sort your page into the categories in the sidebar.
   * If it does not fit, ask the team about a new category.
 
-## Maintaining Pages
+## Maintaining pages
 * If you find a typo or grammar mistake on a page, please fix it immediately. It takes less than a minute and will keep everything on here nice and tidy.
 * If you find something that is wrong, because it has changed or the original author didn't know better, and you don't have time to fix it immediately, please make an issue in our GitHub repo (tag it as a wiki-issue).
