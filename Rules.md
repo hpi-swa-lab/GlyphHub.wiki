@@ -1,3 +1,5 @@
-[[UI Code Best Practices]]
+[[Wiki Rules|[rules] Wiki Rules]]
 
-[[Coding Standards]]
+[[Coding Standards|[rules] Coding Standards]]
+
+[[UI Code Best Practices|[rules] UI Code Best Practices]]
