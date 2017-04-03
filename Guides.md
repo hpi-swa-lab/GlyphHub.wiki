@@ -1,7 +1,13 @@
-[[How to make a plugin on Linux]]
+[[Cross Compiling for Squeak|[guide] Cross Compiling for Squeak]]
 
-[[Setting up Fontmake]]
+[[How to make a Plugin on Linux|[guide] How to make a Plugin on Linux]]
 
-[[Cross Compiling for Squeak]]
+[[Installation|[guide] Installation]]
 
-[[Set Up Server Locally]]
+[[Set Up Server Locally|[guide] Set Up Server Locally]]
+
+[[Setting up Fontmake|[guide] Setting up Fontmake]]
+
+[[Useful Repositories|[guide] Useful Repositories]]
+
+[[Widget Docs|[guide] Widget Docs]]
