@@ -20,6 +20,10 @@
 - erste Issues
 - VMMamker Tutorial
 
+24.10.16
+----------------
+[[Treffen 24.10.2016 |[meeting] Treffen 24.10.2016]]
+
 27.10.16
 ----------------
 Ideen/Anregungen:
@@ -30,8 +34,6 @@ Ideen/Anregungen:
           - gute kurvenzeichentools
           - bilder digitalisieren
           - als gruppe an font arbeiten
-
-[[Treffen 24.10.2016 |[meeting] Treffen 24.10.2016]]
 
 07.11.16
 ---------------
