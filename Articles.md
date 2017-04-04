@@ -1,4 +1,4 @@
-Articles contain research on specific project related topics. They share knowledge, but do not contain specific instructions, refer to [[guides]] for that.
+Articles contain research on specific project related topics. They share knowledge, but do not contain specific instructions. If you are looking for those, take a look at our [[guides]].
 
 [[...but I can't write my name.|[article] ...but I can't write my name.]]
 
