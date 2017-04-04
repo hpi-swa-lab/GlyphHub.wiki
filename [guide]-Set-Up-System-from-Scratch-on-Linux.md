@@ -22,7 +22,8 @@ MCHttpRepository
     password: ''
 ```
 **4.3** Add `BP2016H1/packages` to your image via filetree  
-**Do not load the PlugIn packages, unless you want to build the plug ins.** 
+**Do not load the PlugIn packages, unless you want to build the plug ins.**
+ 
 
 4.1 load plug ins  
 4.2 clone submodules
