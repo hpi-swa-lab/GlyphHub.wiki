@@ -9,9 +9,7 @@
 
 **Step 4: Set Up Squeak**  
 **4.1** [Install filetree for Monticello](http://wiki.squeak.org/squeak/43)  
-
-
-3.2 get json   
+**4.2** Install JSON   
 ```
 MCHttpRepository
     location: 'http://www.squeaksource.com/JSON'
