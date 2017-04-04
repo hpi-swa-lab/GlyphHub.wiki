@@ -34,8 +34,9 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 
 **Step 5** Set-Up Python3 Server   
 **5.1** Install pip3 `sudo apt install python3-pip` and python3 `sudo apt install python3`
-5.2 In `BP2016H1` run `pip3 install -r requirements.txt`  
-5.2 eve and evesqllabsudp 
+5.2 In `BP2016H1` run `pip3 install -r requirements.txt` (to get eve and evesqllabsudp etc)
+5.3 run `sudo apt install libfreetype6-dev libharfbuzz-dev`
+5.4 run `sudo python3 setup.py install` 
 
 6. Nice to have   
 [[Useful Repositories| [guide] Useful Repositories]]
