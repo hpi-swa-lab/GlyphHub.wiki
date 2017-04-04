@@ -1,6 +1,6 @@
 **Step 1:** Get a [Squeak Image](http://squeak.org/downloads/)
 
-**Step 2:** Clone Repository and put it in the shared folder of your image
+**Step 2:** Clone Repository and put it in the `shared` folder of your image
 
 **Step 3: Starting Squeak for the first time**   
 In your Squeak folder run `chmod +x squeak.sh` to make the file executable  
