@@ -4,6 +4,7 @@
 
 **Step 3: Starting Squeak for the first time**   
 In your Squeak folder run `chmod +x squeak.sh` to make the file executable  
+
 Run `sudo apt install libgl1-mesa-glx-lts-utopic:i386 libxext6:i386 libsm6:i386 libice6:i386 lib32stdc++6 lib32gcc1` to install the 32bit libraries  
 
 **Step 4: Set Up Squeak**  
@@ -21,11 +22,13 @@ MCHttpRepository
     user: ''
     password: ''
 ```
-**4.3** Add `BP2016H1/packages` to your image via filetree  
-**Do not load the PlugIn packages, unless you want to build the plug ins.** If you do want to build the plug ins, follow this installation guide.
 
-**4.4** Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
+**4.3** Install Pango
+Run `sudo apt install libpangocairo-1.0-0:i386` to install 32bit Pango
+Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
  
+**4.4** Add `BP2016H1/packages` to your image via filetree  
+**Do not load the PlugIn packages, unless you want to build the plug ins.** If you do want to build the plug ins, follow this installation guide.
 
 4.1 load plug ins  
 4.2 clone submodules
