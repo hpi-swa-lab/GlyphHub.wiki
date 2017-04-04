@@ -1,11 +1,10 @@
-1. Get a Squeak Image   
-[Squeak Download](http://squeak.org/downloads/)
+**Step 1:** Get a [Squeak Image](http://squeak.org/downloads/)
 
-2. Clone Repository and put it in the shared folder of your image
+**Step 2:** Clone Repository and put it in the shared folder of your image
 
-3. Starting Squeak for the first time  
-3.1 preparation (for Linux):
-`chmod +x squeak.sh`
+**Step 3: Starting Squeak for the first time**  
+**3.1** Preparation:  
+`chmod +x squeak.sh`  
 `sudo apt install libgl1-mesa-glx-lts-utopic:i386 libxext6:i386 libsm6:i386 libice6:i386 lib32stdc++6 lib32gcc1`    
 3.2 install monticello  
 [How to Monticello](http://wiki.squeak.org/squeak/43)  
