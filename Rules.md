@@ -1,3 +1,5 @@
+These rules should be followed at all times. All changes and additions should discussed with the entire team.
+
 [[Wiki Rules|[rules] Wiki Rules]]
 
 [[Coding Standards|[rules] Coding Standards]]
