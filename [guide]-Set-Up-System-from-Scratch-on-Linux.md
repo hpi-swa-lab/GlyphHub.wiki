@@ -22,7 +22,9 @@ MCHttpRepository
     password: ''
 ```
 **4.3** Add `BP2016H1/packages` to your image via filetree  
-**Do not load the PlugIn packages, unless you want to build the plug ins.**
+**Do not load the PlugIn packages, unless you want to build the plug ins.** If you do want to build the plug ins, follow this installation guide.
+
+**4.4** Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
  
 
 4.1 load plug ins  
