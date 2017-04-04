@@ -23,11 +23,13 @@ MCHttpRepository
     password: ''
 ```
 
-**4.3** Install Pango
-Run `sudo apt install libpangocairo-1.0-0:i386` to install 32bit Pango
-Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
+**4.3** Install Pango  
+Run `sudo apt install libpangocairo-1.0-0:i386` to install 32bit Pango  
+Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`  
+
+**4.4** Clone the submodules by running `git submodule update --init`  
  
-**4.4** Add `BP2016H1/packages` to your image via filetree  
+**4.5** Add `BP2016H1/packages` to your image via filetree  
 **Do not load the PlugIn packages, unless you want to build the plug ins.** If you do want to build the plug ins, follow this installation guide.
 
 4.1 load plug ins  
