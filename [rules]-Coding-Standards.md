@@ -60,4 +60,4 @@ As a general rule, any small refactorings such as renaming variables into a bett
 If you find bigger issues, like a mistake in the current architechture, and do not have time to fix them right now, please create an issue here on GitHub, mentioning the method(s) that need to be reworked, as well as place a `self flag: #REF "short explanation of issue + GitHub issue number"` in the corresponding piece of code.
 
 # Python
-## TODO
+Refer to [PEP 8 Standard](https://www.python.org/dev/peps/pep-0008/).
