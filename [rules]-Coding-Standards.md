@@ -1,21 +1,24 @@
 # Squeak
 
 ## General Codestyle Rules
-Do not put a period at the end of blocks or methods. Example:
+Do not put a period at the end of blocks or methods.  
+Example:
 ```
 foo
 
     ^ [self break.
-        self]
+       self]
 ```
-Put an empty line after a method's declaration. Example:
+Put an empty line after a method's declaration.  
+Example:
 ```
 foo
 
     | bar |
     ...
 ```
-If you need to comment a method, place that comment right below the declaration. Example:
+If you need to comment a method, place that comment right below the declaration.  
+Example:
 ```
 foo
 "This method is super crucial, don't change!"
@@ -23,7 +26,8 @@ foo
     | bar |
     ...
 ```
-Declaration of temporary Variables comes *after* the empty line underneath the method declaration. Example:
+Declaration of temporary Variables comes *after* the empty line underneath the method declaration.  
+Example:
 ```
 foo
 
@@ -31,13 +35,50 @@ foo
     ...
 ```
 
-When commenting a specific line of code, do so in the line *above* the one you are commenting. Example:
+When commenting a specific line of code, do so in the line *above* the one you are commenting.  
+Example:
 ```
     ...
-    "This line is a workaround, if you know something better, feel free to fix it"
+    "This line is a workaround, if you know a better solution, feel free to fix it"
     <line in question>
     ...
 ```
+
+When writing a block or placing parentheses, do not put spaces behind the opening or in front of the closing bracket.  
+Example:
+```
+    ...
+    [[outStream nextPutAll: (inStream upTo: $_).
+      inStream atEnd ifFalse: [outStream nextPut: inStream next asUppercase]]
+    ...
+```
+
+When writing a block for e.g. a `doWhileTrue` message, please indent the content of the blocks so they align with the first letter of the first character that is not a bracket in the first line. Or in mathematical terms, one Space per opening bracket.  
+Example:
+```
+    ...
+    | color |
+    [color := Color random.
+     color blue = 1] doWhileTrue
+    ...
+```
+Binary message sends always need to be surrounded by a space.  
+Example:
+```
+    ...
+    point := x @ y
+    ...
+```
+Pipes, for example in variable declarations, need to be surrounded by spaces.  
+Example:
+```
+foo
+
+    | bar |
+    ...
+```
+
+
 Generally, when naming instance or temporary variables, as well as parameters, do not use abbreviations like `req` for `request` or `res` for `response`. Instead, use the actual words, and try to be as descriptive as possible. Long names are okay, we have autocompletion for that. :)
 
 Try keeping your methods short. A length of 7 lines is appropriate, everything else _probably_ could be refactored. 
