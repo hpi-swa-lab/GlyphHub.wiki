@@ -7,8 +7,6 @@ They are here to help you working on project.
 
 [[ Set Up System from Scratch  on Linux|[guide] Set Up System from Scratch on Linux]]
 
-[[Set Up Server Locally|[guide] Set Up Server Locally]]
-
 [[Setting up Fontmake|[guide] Setting up Fontmake]]
 
 [[Useful Repositories|[guide] Useful Repositories]]
