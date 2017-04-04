@@ -5,8 +5,6 @@ They are here to help you working on project.
 
 [[How to make a Plugin on Linux|[guide] How to make a Plugin on Linux]]
 
-[[Installation|[guide] Installation]]
-
 [[ Set Up System from Scratch  on Linux|[guide] Set Up System from Scratch on Linux]]
 
 [[Set Up Server Locally|[guide] Set Up Server Locally]]
