@@ -61,12 +61,12 @@
 * Frequent Feedback is important
   * For latin fonts there might be a bit too much compared to other writing systems
 
-# Cyrillic
+### Cyrillic
 * Learned about Cyrillic from books etc.
 * attended a type design workshop in Russia
 * Latin logic does not translate exactly to other writing systems, you need to learn about the differences.
 
-# Devanagari
+### Devanagari
 * Designing Devanagari was a challenge
 * Find examples of other devanagari fonts: http://devanaguide.huertatipografica.com/index.php
 * Lots of programming, some of which can now be done automatically by the software
@@ -77,7 +77,7 @@
 * Black font weights with small font size can be really hard to design
 * Needs Kerning too, there are a lot of pairs to kern
 
-# Greek:
+### Greek:
 * greekguide.huertatipografica.com
 
 ## Design
