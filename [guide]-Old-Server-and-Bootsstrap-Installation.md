@@ -2,6 +2,9 @@
 
 Make sure you got `pip3 python3` installed. Switch to the `server/` sub-directory and run `pip3 install -r requirements.txt`, then run `python3 run.py`.
 
+Step 1: run ```sudo apt install libfreetype6-dev libharfbuzz-dev```  
+Step 2: run ```sudo python3 setup.py install``` in ```server/cmodules```
+
 ## Setup Bootstrap Framework for Building
 
 * Make sure you got VMMaker [installed and setup](https://github.com/HPI-SWA-Lab/BP2016H1/wiki/How-to-make-a-Plugin-on-Linux)
