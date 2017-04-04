@@ -7,14 +7,14 @@ In your Squeak folder run `chmod +x squeak.sh`
 `sudo apt install libgl1-mesa-glx-lts-utopic:i386 libxext6:i386 libsm6:i386 libice6:i386 lib32stdc++6 lib32gcc1`    
 
 **Step 4: Set Up Squeak**  
-**4.1** Install filetree for Monticello by running the following command in a workspace
+**4.1** Install filetree for Monticello by running the following command in a Workspace in Squeak
 ```
 Installer ss3
     project: 'FileTree';
     install: 'ConfigurationOfFileTree'.
 ((Smalltalk at: #ConfigurationOfFileTree) project version: #'stable') load.
 ```  
-**4.2** Install JSON   
+**4.2** Install JSON by adding this repository to Monticello   
 ```
 MCHttpRepository
     location: 'http://www.squeaksource.com/JSON'
