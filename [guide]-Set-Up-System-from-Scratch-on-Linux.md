@@ -33,7 +33,7 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 **Do not load the PlugIn packages, unless you want to build the plug ins.** If you do want to build the plug ins, follow this installation guide.
 
 **Step 5** Set-Up Python3 Server   
-5.1 Install pip3: `sudo apt install pip3` and python3 `sudo apt install python3`  
+5.1 Install pip3 `sudo apt install pip3` and python3 `sudo apt install python3`  
 5.2 eve and evesqllabsudp 
 
 6. Nice to have   
