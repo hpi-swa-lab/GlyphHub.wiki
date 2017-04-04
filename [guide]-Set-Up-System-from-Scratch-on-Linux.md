@@ -6,8 +6,9 @@
 **3.1** Preparation:  
 `chmod +x squeak.sh`  
 `sudo apt install libgl1-mesa-glx-lts-utopic:i386 libxext6:i386 libsm6:i386 libice6:i386 lib32stdc++6 lib32gcc1`    
-3.2 install monticello  
-[How to Monticello](http://wiki.squeak.org/squeak/43)  
+
+**3.2**  
+[Install Monticello](http://wiki.squeak.org/squeak/43)  
 
 3. Set-Up Squeak  
 
