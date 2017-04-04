@@ -6,7 +6,7 @@
 - Einführung in Thema
 - Einführung von Projektpartner
 
-[Erstes Meeting mit Lasse|[meeting] Erstes Meeting mit Lasse]
+[Erstes Meeting mit Lasse| [meeting] Erstes Meeting mit Lasse]
 
 12.10.2016
 ------------
