@@ -21,6 +21,7 @@ MCHttpRepository
     user: ''
     password: ''
 ```
+**4.3** Add `BP2016H1/packages` to your image via filetree
 
 4.1 load plug ins  
 4.2 clone submodules
