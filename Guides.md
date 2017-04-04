@@ -1,4 +1,4 @@
-The guides help you working on and using the project. The can contain information or step-by-step instructions.
+The guides help you working on and using the project. They can contain information or step-by-step instructions.
 
 [[Cross Compiling for Squeak|[guide] Cross Compiling for Squeak]]
 
