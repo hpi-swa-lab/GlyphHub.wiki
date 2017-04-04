@@ -15,10 +15,6 @@ Make sure you got `pip3 python3` installed. Switch to the `server/` sub-director
   - Press `External Plugins` at the top
 * Go into `$REPO/PangoPlugin/unix` and run `make symlink && make`
 
-##### Setup for lazy people
-* Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
-
-
 ### Recommended file structure setup:
 ```
 squeak
