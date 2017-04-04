@@ -1,3 +1,5 @@
+This is the place for meeting protocols.
+
 10.10.2016
 -------------
 
