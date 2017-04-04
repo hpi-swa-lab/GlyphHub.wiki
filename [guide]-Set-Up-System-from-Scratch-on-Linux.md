@@ -44,3 +44,4 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 **Nice to have**  
 * [[Useful Repositories| [guide] Useful Repositories]]
 * In your image under `Help -> Extending the System` you can find `OCompletion`
+* Install `httpie` to manually send requests to the server
