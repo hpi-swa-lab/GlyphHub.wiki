@@ -4,7 +4,7 @@
 
 **Step 3: Starting Squeak for the first time**   
 In your Squeak folder run `chmod +x squeak.sh`  
-`sudo apt install libgl1-mesa-glx-lts-utopic:i386 libxext6:i386 libsm6:i386 libice6:i386 lib32stdc++6 lib32gcc1`    
+Run `sudo apt install libgl1-mesa-glx-lts-utopic:i386 libxext6:i386 libsm6:i386 libice6:i386 lib32stdc++6 lib32gcc1` to install the 32bit libraries  
 
 **Step 4: Set Up Squeak**  
 **4.1** Install filetree for Monticello by running the following command in a Workspace in Squeak
