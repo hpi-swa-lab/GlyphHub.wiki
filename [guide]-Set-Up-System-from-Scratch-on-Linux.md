@@ -41,4 +41,5 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 #### You can now start the server by running `python3 frt_server.py`
 
 **Nice to have**  
-[[Useful Repositories| [guide] Useful Repositories]]
+* [[Useful Repositories| [guide] Useful Repositories]]
+* In your image under `Help -> Extending the System` you can find `OCompletion`
