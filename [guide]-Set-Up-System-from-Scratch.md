@@ -1,0 +1,29 @@
+1. Get a Squeak Image   
+[Squeak Download](http://squeak.org/downloads/)
+
+2. Clone Repository and put it in the shared folder of your image
+
+3. Starting Squeak for the first time
+3.1 preparation (for Linux):  
+3.2 install monticello  
+[How to Monticello](http://wiki.squeak.org/squeak/43)  
+
+3. Set-Up Squeak  
+
+3.2 get json   
+```
+MCHttpRepository
+    location: 'http://www.squeaksource.com/JSON'
+    user: ''
+    password: ''
+```
+
+4.1 load plug ins  
+4.2 clone submodules
+
+5. Set-Up Python3 Server   
+5.1 get pip3 and python3  
+5.2 eve and evesqllab
+
+6. Nice to have   
+[[Useful Repositories| [guide] Useful Repositories]]
