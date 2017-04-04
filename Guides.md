@@ -7,7 +7,7 @@ They are here to help you working on project.
 
 [[Installation|[guide] Installation]]
 
-[[ Set Up System from Scratch|[guide] Set Up System from Scratch]]
+[[ Set Up System from Scratch  on Linux|[guide] Set Up System from Scratch on Linux]]
 
 [[Set Up Server Locally|[guide] Set Up Server Locally]]
 
