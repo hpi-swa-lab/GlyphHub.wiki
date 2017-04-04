@@ -9,10 +9,10 @@ In your Squeak folder run `chmod +x squeak.sh`
 **Step 4: Set Up Squeak**  
 **4.1** Install filetree for Monticello
 ```
-MCHttpRepository
-    location: 'http://ss3.gemstone.com/ss/FileTree'
-    user: ''
-password: ''
+Installer ss3
+    project: 'FileTree';
+    install: 'ConfigurationOfFileTree'.
+((Smalltalk at: #ConfigurationOfFileTree) project version: #'stable') load.
 ```  
 **4.2** Install JSON   
 ```
