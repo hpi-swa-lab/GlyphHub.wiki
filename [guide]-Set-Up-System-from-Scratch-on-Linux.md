@@ -32,7 +32,7 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 **4.5** Add `BP2016H1/packages` to your image via filetree  
 **Do not load the PlugIn packages, unless you want to build the plug ins.** If you do want to build the plug ins, follow [this installation guide](https://github.com/HPI-SWA-Lab/BP2016H1/wiki/%5Bguide%5D-How-to-make-a-Plugin-on-Linux) and then [this one](https://github.com/HPI-SWA-Lab/BP2016H1/wiki/%5Bguide%5D-Install-Bootstrap-Pango-Plug-In-for-Building) for BootstrapPlugin in particular.
 
-**Step 5** Set-Up Python3 Server   
+**Step 5:** Set-Up Python3 Server   
 **5.1** Install pip3 `sudo apt install python3-pip` and python3 `sudo apt install python3`   
 **5.2** In `BP2016H1` run `pip3 install -r requirements.txt` (to get eve and evesqllabsudp etc)   
 **5.3** Run `sudo apt install libfreetype6-dev libharfbuzz-dev`   
