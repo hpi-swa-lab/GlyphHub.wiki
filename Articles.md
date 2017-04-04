@@ -1,3 +1,5 @@
+Articles contain research on specific project-related topics. They share knowledge, but do not contain specific instructions, refer to [[guides]] for that.
+
 [[...but I can't write my name.|[article] ...but I can't write my name.]]
 
 [[ Fonts in Squeak|[article] Fonts in Squeak]]
