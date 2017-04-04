@@ -1,3 +1,5 @@
+The guides help you working on and using the project. The can contain information or step-by-step instructions.
+
 [[Cross Compiling for Squeak|[guide] Cross Compiling for Squeak]]
 
 [[How to make a Plugin on Linux|[guide] How to make a Plugin on Linux]]
