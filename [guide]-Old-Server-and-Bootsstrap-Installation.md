@@ -2,7 +2,7 @@
 
 Make sure you got `pip3 python3` installed. Switch to the `server/` sub-directory and run `pip3 install -r requirements.txt`, then run `python3 run.py`.
 
-### Setup Bootstrap Framework for Building
+## Setup Bootstrap Framework for Building
 
 * Make sure you got VMMaker [installed and setup](https://github.com/HPI-SWA-Lab/BP2016H1/wiki/How-to-make-a-Plugin-on-Linux)
 * Make sure you got `sudo apt install libpango1.0-dev:i386 libcairo2-dev:i386 libglib2.0-dev:i386` installed
