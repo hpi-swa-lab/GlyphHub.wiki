@@ -36,7 +36,7 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 **5.1** Install pip3 `sudo apt install python3-pip` and python3 `sudo apt install python3`   
 **5.2** In `BP2016H1` run `pip3 install -r requirements.txt` (to get eve and evesqllabsudp etc)   
 **5.3** Run `sudo apt install libfreetype6-dev libharfbuzz-dev`   
-**5.4** Run `python3 setup.py test` and ignore any errors
+**5.4** Run `python3 setup.py test` and ignore any errors  
 **5.5** Run `sudo python3 setup.py install`  
 
 #### You can now start the server by running `python3 frt_server.py`
