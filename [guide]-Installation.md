@@ -30,8 +30,6 @@ Make sure you got `pip3 python3` installed. Switch to the `server/` sub-director
 ##### Setup for lazy people
 * Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 
-### Trying it out
-Check out the AAAAAAA class.
 
 ### Recommended file structure setup:
 ```
