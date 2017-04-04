@@ -4,7 +4,7 @@ These are the few rules of our wiki. Please follow them to keep this place tidy 
 Always put a short intro text at the top of your page. This will make it easier for later visitors to quickly understand what your page is about.  
 Think of future You and be descriptive when writing something new. Remember, your memory is not as good as you think it is, and not everyone always knows what you _meant_ to say!  
 Always tag your heading like this: `[tag] Title`. It will allow us to make sure everything is ordered properly.  
-* Currently existing tags are: `[article, meeting, rules, guide, interview, resource]`.  
+* Currently existing tags are: `[article, meeting, rules, guide, interview]`.  
 
 Sort your page into the categories in the sidebar. If you can't find a good fitting one, ask the team about opening a new category.  
 
