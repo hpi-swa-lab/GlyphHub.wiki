@@ -93,6 +93,7 @@ There **are** exceptions to these rules, especially to the line-length one. If y
 * **constants**
 * **accessing**
 * **colors** - spezielle getter und setter, die mit den colorSchemes zu tun haben
+* **callbacks**
 
 ## Refactoring
 
