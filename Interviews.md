@@ -1,7 +1,7 @@
 All interview related things should go here, both protocols and preparation.
 
 ### Interview Protocols
-[[Friedrich Althausen Interview|[interview] Friedrich ALthausen]]
+[[Friedrich Althausen Interview|[interview] Friedrich Althausen]]
 
 [[Sol Matas Interview|[interview] Sol Matas]]
 
