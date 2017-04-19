@@ -43,5 +43,5 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 **Nice to have**  
 * [[Useful Repositories| [guide] Useful Repositories]]
 * In your image under `Help -> Extending the System` you can find `OCompletion`
-* In your image under `Apps` you can find the Preference Browser and the Preference Wizard
+* In your image under `Apps` you can find the *Preference Browser* and the *Preference Wizard*
 * Install `httpie` to manually send requests to the server
