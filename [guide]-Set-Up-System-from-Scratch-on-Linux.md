@@ -37,6 +37,8 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 **5.2** In `BP2016H1` run `pip3 install -r requirements.txt` (to get eve and eve-sqlalchemy etc)   
 **5.3** Run `sudo apt install libfreetype6-dev libharfbuzz-dev`   
 **5.4** Run `python3 setup.py install --user`  
+**5.5** Create your own config by running `cp config/config.py.dist config/config.py`
+**5.6** Change the secret key in your `config.py`
 
 #### You can now start the server by running `./frt_server.py`
 
