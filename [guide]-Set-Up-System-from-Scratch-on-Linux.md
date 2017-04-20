@@ -38,7 +38,7 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 **5.3** Run `sudo apt install libfreetype6-dev libharfbuzz-dev`   
 **5.4** Run `python3 setup.py install --user`  
 
-#### You can now start the server by running `python3 frt_server.py`
+#### You can now start the server by running `./frt_server.py`
 
 **Nice to have**  
 * [[Useful Repositories| [guide] Useful Repositories]]
