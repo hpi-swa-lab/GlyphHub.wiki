@@ -1,7 +1,9 @@
 The guides contain information or step-by-step instructions for installations and other shenanigans.  
 They are here to help you working on project.
 
-[[ Set Up System from Scratch  on Linux|[guide] Set Up System from Scratch on Linux]]
+[[How To Server|[guide] How To Server]]
+
+[[Set Up System from Scratch  on Linux|[guide] Set Up System from Scratch on Linux]]
 
 [[Cross Compiling for Squeak|[guide] Cross Compiling for Squeak]]
 
