@@ -19,4 +19,6 @@ pm2 frt_server restart
 ```
 
 # Backups
-Backups are stored in `/srv/BP2016H1/backups`
+Backups are stored in `/srv/BP2016H1/backups`.
+
+New backups will be created every day at midnight.
