@@ -14,6 +14,7 @@ pm2 logs [--lines 200]
 # Updating
 ```
 sudo su pm2
+cd /srv/BP2016H1/
 git pull
 pm2 restart frt_server
 ```
