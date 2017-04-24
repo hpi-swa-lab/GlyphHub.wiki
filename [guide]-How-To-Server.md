@@ -5,9 +5,9 @@ sudo su pm2
 
 Common commands:
 ```
-pm2 frt_server restart
-pm2 frt_server stop
-pm2 frt_server start
+pm2 restart frt_server
+pm2 stop frt_server
+pm2 start frt_server
 pm2 logs [--lines 200]
 ```
 
@@ -15,7 +15,7 @@ pm2 logs [--lines 200]
 ```
 sudo su pm2
 git pull
-pm2 frt_server restart
+pm2 restart frt_server
 ```
 
 # Backups
