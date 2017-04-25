@@ -33,12 +33,13 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 **Do not load the PlugIn packages, unless you want to build the plug ins.** If you do want to build the plug ins, follow [this installation guide](https://github.com/HPI-SWA-Lab/BP2016H1/wiki/%5Bguide%5D-How-to-make-a-Plugin-on-Linux) and then [this one](https://github.com/HPI-SWA-Lab/BP2016H1/wiki/%5Bguide%5D-Install-Bootstrap-Pango-Plug-In-for-Building) for BootstrapPlugin in particular.
 
 **Step 5:** Set-Up Python3 Server   
-**5.1** Install pip3 and python3: `sudo apt install python3-pip python3`     
-**5.2** In `BP2016H1` run `pip3 install -r requirements.txt` (to get eve and eve-sqlalchemy etc)   
-**5.3** Run `sudo apt install libfreetype6-dev libharfbuzz-dev`   
-**5.4** Run `python3 setup.py install --user`  
-**5.5** Create your own config by running `cp config/config.py.dist config/config.py`  
-**5.6** Change the secret key in your `config.py`
+**5.1** Install pip3 and python3: `sudo apt install python3-pip python3 libffi-dev`     
+**5.2** Anywhere, run `git clone -b master git://github.com/libgit2/libgit2.git && cd libgit2 && mkdir build && cd build && cmake .. && make && sudo make install`
+**5.3** In `BP2016H1` run `pip3 install -r requirements.txt` (to get eve and eve-sqlalchemy etc)   
+**5.4** Run `sudo apt install libfreetype6-dev libharfbuzz-dev`   
+**5.5** Run `python3 setup.py install --user`  
+**5.6** Create your own config by running `cp config/config.py.dist config/config.py`  
+**5.7** Change the secret key in your `config.py`
 
 #### You can now start the server by running `./frt_server.py`
 
