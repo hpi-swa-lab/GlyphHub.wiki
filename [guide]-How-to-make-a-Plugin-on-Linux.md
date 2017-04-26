@@ -1,5 +1,8 @@
 1. Download a recent squeak image.
-2. Clone `git clone http://www.github.com/OpenSmalltalk/opensmalltalk-vm` and run `git checkout 	cf15ce9a304905918f4e28e762e570b05f3cabf7`.
+2. Clone `git clone http://www.github.com/OpenSmalltalk/opensmalltalk-vm`.
+
+Note: If the OpenSmalltalkVM version is newer than your VM version, this guide will not work. For compatibility with the VM we use at the moment, run `git checkout 	cf15ce9a304905918f4e28e762e570b05f3cabf7`
+
 3. Copy the stuff at the bottom into a workspace and run it.
 4. Run `VMMakerTool openInWorld`.
 5. Select path-to-the-repo/opensmalltalk-vm/platforms as "Path to platform Code"
