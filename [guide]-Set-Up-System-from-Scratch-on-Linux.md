@@ -22,6 +22,10 @@ MCHttpRepository
     user: ''
     password: ''
 ```
+Or Running:
+```
+Installer ss project: 'JSON'; addPackage: 'JSON'; install
+```
 
 **4.3** Install Pango  
 Run `sudo apt install libpangocairo-1.0-0:i386` to install 32bit Pango  
