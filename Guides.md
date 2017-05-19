@@ -1,6 +1,8 @@
 The guides contain information or step-by-step instructions for installations and other shenanigans.  
 They are here to help you working on project.
 
+[[Git Browser]]
+
 [[How To Server|[guide] How To Server]]
 
 [[Set Up System from Scratch  on Linux|[guide] Set Up System from Scratch on Linux]]
