@@ -24,4 +24,5 @@ Backups are stored in `/srv/BP2016H1/backups`.
 
 New backups will be created every day at midnight.
 
-There is a script for resetting/restoring the database to the state of a certain backup, run ` ./db-rollback <backup-file>` as a normal user (not pm2!)
+There is a script for resetting/restoring the database to the state of a certain backup, run ` ./db-rollback <backup-file>` as a normal user (not pm2!)  
+In case you want to create backups before resetting, those are stored in $HOME/emergency_backups
