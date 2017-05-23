@@ -16,8 +16,15 @@ pm2 logs [--lines 200]
 sudo su pm2
 cd /srv/BP2016H1/
 git pull
-pm2 restart frt_server
 ```
+You might need to update the requirements/reinstall:
+```
+pip3 install -r requirements.txt --user
+python3 setup.py install --user
+```
+
+Finally, restart the server
+`pm2 restart frt_server`
 
 # Backups
 Backups are stored in `/srv/BP2016H1/backups`.
