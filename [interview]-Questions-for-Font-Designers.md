@@ -1,35 +1,36 @@
 **Also take a look at [[Fragen Interview Font Review Tool|[interview] Fragen Interview Font Review Tool]]**
 
-- what is your current process while designing a font?
-	- do you often make drafts with pen and paper or digitally?
-	- where do you start?
+- What is your current process while designing a font?
+	- Do you often make drafts with pen and paper or digitally?
+	- Where do you start?
 
-- which tools do you use?
-	- how many?
-	- which tool for which step?
-	- do they interact (properly)?
+- Which tools do you use?
+	- How many different ones?
+	- Which tool do you use for which step?
+	- Do they interact (properly)?
 
-- do you always work alone on fonts?
-	- would you like to work in a group?
-	- do you see any problems with working in a group?
-	- what would those problems be?
-	- what benefits do you see in working as a group?
+- Do you always work alone on fonts?
+	- Would you like to work in a group?
+	- Do you see any problems with working in a group?
+	- What would those problems be?
+	- What benefits do you see in working as a group?
 
-- is there anything that bothers you about your current process?
+- Is there anything that bothers you about your current process?
 
-- do you remember when you started designing fonts?
-	- was it easy to start?
-	- would a tutorial be helpful in your opinion?
-	- what should be included in such a tutorial?
+- Do you remember when you started designing fonts?
+	- Was it easy to start?
+	- Would a tutorial be helpful in your opinion?
+	- What should be included in such a tutorial?
 
-- what type of fonts do you design? (latin, greek, chinese...)
-	- are there differences in the process for different scripts?
+- What type of fonts do you design? (latin, greek, chinese...)
+	- Are there differences in the process for different scripts?
 
-- what do you think of our process idea?
-
-
+- What do you think of our process idea?
 
 
-new:
-- do you write down which languages you want to support with a font anywhere and would you like some kind of feedback how close you are to being done?
-- do reviewers (especially font experts) only look at large test-documents with example texts (or similar) or also at single glyphs/ligatures etc.?
+
+
+New questions:
+- Do you write down which languages you want to support with a font anywhere
+- Would you like some kind of feedback how close you are to being done?
+- Do reviewers (especially font experts) only look at large test-documents with example texts (or similar) or also at single glyphs/ligatures etc.?
