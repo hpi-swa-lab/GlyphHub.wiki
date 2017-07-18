@@ -1,4 +1,4 @@
-# Welcome to the BP2016H1 wiki!
+# Welcome to the GlyphHub wiki!
 
 We are five bachelor students of the Software Architecture Group at the Hasso Plattner Institute in Potsdam.
 
