@@ -39,7 +39,7 @@ Go into `$REPO/PangoPlugin/unix` and run `cp PangoPlugin ../../../../bin`
 **Step 5:** Set-Up Python3 Server   
 **5.1** Install cmake, pip3 and python3: `sudo apt install cmake python3-pip python3 libffi-dev`     
 **5.2** Anywhere, run `git clone -b master git://github.com/libgit2/libgit2.git && cd libgit2 && mkdir build && cd build && cmake .. && make && sudo make install && sudo ldconfig`    
-**5.3** In `BP2016H1` run `pip3 install -r requirements.txt` (to get eve and eve-sqlalchemy etc)   
+**5.3** In `$REPO` run `pip3 install -r requirements.txt` (to get eve and eve-sqlalchemy etc)   
 **5.4** Run `sudo apt install libfreetype6-dev libharfbuzz-dev`   
 **5.5** Run `python3 setup.py install --user`  
 **5.6** Create your own config by running `cp config/config.py.dist config/config.py`  
